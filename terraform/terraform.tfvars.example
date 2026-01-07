@@ -1,0 +1,3 @@
+aws_region    = "us-east-1"
+billing_email = "you@example.com"
+vpn_server_cert_arn = "arn:aws:acm:..."

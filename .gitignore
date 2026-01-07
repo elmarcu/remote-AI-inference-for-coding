@@ -1,0 +1,88 @@
+############################
+# Terraform core
+############################
+
+# Local Terraform state
+.terraform/
+.terraform.lock.hcl
+
+# State files (NEVER commit)
+*.tfstate
+*.tfstate.*
+
+# Crash logs
+crash.log
+crash.*.log
+
+############################
+# Terraform variables (SECRETS)
+############################
+
+# DO NOT COMMIT real values
+terraform.tfvars
+terraform.tfvars.json
+
+# Optional per-env overrides
+*.auto.tfvars
+*.auto.tfvars.json
+
+############################
+# Credentials / secrets
+############################
+
+# AWS
+.aws/
+aws-credentials
+.env
+.env.*
+
+# SSH keys
+*.pem
+*.key
+id_rsa
+id_rsa.pub
+
+############################
+# Lambda / build artifacts
+############################
+
+# Zip files for Lambda
+*.zip
+lambda_package/
+
+# Python cache (Lambda)
+__pycache__/
+*.pyc
+
+############################
+# Logs
+############################
+
+*.log
+
+############################
+# OS junk
+############################
+
+.DS_Store
+Thumbs.db
+
+############################
+# IDEs / editors
+############################
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+############################
+# Local scripts / helpers
+############################
+
+# Local-only scripts (keep examples instead)
+scripts/local/
+
+#certificates
+certs/
+vpn-certs/
