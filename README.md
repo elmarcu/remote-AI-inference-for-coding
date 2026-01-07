@@ -1,3 +1,6 @@
+# WORK IN PROGRESS
+# ISSUES WITH VPC ACCESS and ec2 api service
+
 # Remote AI Inference for Coding
 
 This project runs **coding-focused AI models remotely** so your local machine doesn’t melt.
